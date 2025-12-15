@@ -95,10 +95,10 @@ How much wood would a woodchuck chuck if a woodchuck could chuck wood?
 
 ### Sung Phrase (10-15 seconds)
 
-Sing a major scale, ascending then descending:
+Sing a major scale, ascending:
 
 ```
-Do - Re - Mi - Fa - Sol - La - Ti - Do - Ti - La - Sol - Fa - Mi - Re - Do
+Do - Re - Mi - Fa - Sol - La - Ti - Do
 ```
 
 **Tips:**

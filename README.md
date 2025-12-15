@@ -285,7 +285,7 @@ How much wood would a woodchuck chuck if a woodchuck could chuck wood?
 
 **Sung (10-15s):**
 ```
-Do - Re - Mi - Fa - Sol - La - Ti - Do - Ti - La - Sol - Fa - Mi - Re - Do
+Do - Re - Mi - Fa - Sol - La - Ti - Do
 ```
 
 See [instructions.md](instructions.md) for comprehensive recording guidelines.
